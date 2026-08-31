@@ -24,7 +24,10 @@
     slides[current].classList.add('active');
     dots[current].classList.add('active');
     counter.textContent = `${current + 1} / ${slides.length}`;
+    document.getElementById('deck').classList.toggle('hide-watermark', current === 0 || current === slides.length - 1);
   }
+
+  goTo(0);
 
   prevBtn.addEventListener('click', () => goTo(current - 1));
   nextBtn.addEventListener('click', () => goTo(current + 1));

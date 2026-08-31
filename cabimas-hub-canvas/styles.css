@@ -40,8 +40,63 @@ html, body {
   text-transform: uppercase;
 }
 
-.toolbar-brand { color: var(--gold); font-weight: 600; }
+.toolbar-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  background: var(--white);
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
 .toolbar-rev { color: var(--muted); }
+
+.logo-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+  border: 1px solid rgba(201, 162, 39, 0.25);
+  width: fit-content;
+}
+
+.logo-card-hero { margin-bottom: 1.25rem; }
+.logo-card-finale { margin: 1.25rem auto; }
+
+.project-logo { display: block; object-fit: contain; }
+.project-logo-full { max-height: 200px; width: auto; max-width: min(420px, 80vw); }
+
+.deck-watermark {
+  position: absolute;
+  bottom: 1.25rem;
+  right: calc(50% - var(--slide-w) / 2 + 1.25rem);
+  z-index: 20;
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  background: rgba(255,255,255,0.92);
+  border-radius: 6px;
+  padding: 3px 8px;
+  opacity: 0.85;
+  pointer-events: none;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  transition: opacity 0.3s;
+}
+
+#deck.hide-watermark .deck-watermark { opacity: 0; visibility: hidden; }
+
+@media (max-width: 900px) {
+  .deck-watermark {
+    right: 2vw;
+    height: 22px;
+  }
+  .project-logo-full { max-height: 150px; }
+  .toolbar-logo { height: 28px; padding: 3px 6px; }
+}
+
+@media print {
+  .deck-watermark { opacity: 0.6; }
+}
 
 .toolbar-nav {
   display: flex;
