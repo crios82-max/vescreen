@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabimas Energy + Marine Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="toolbar">
+    <span class="toolbar-brand">CABIMAS · ENERGY + MARINE HUB</span>
+    <span class="toolbar-rev">REV 04 · 30 AGO 2026</span>
+    <div class="toolbar-nav">
+      <button id="prevBtn" aria-label="Anterior">←</button>
+      <span id="slideCounter">1 / 10</span>
+      <button id="nextBtn" aria-label="Siguiente">→</button>
+    </div>
+  </nav>
+
+  <main id="deck">
+    <!-- SLIDE 1: PORTADA -->
+    <section class="slide active" data-slide="1">
+      <div class="slide-bg" style="background-image: url('assets/lago-maracaibo-satelite.jpg')"></div>
+      <div class="slide-overlay gradient-dark"></div>
+      <div class="slide-content hero">
+        <p class="eyebrow">Centro Empresarial Petrolero de Cabimas</p>
+        <h1>Cabimas<br><span class="accent">Energy + Marine Hub</span></h1>
+        <p class="lead">Una plataforma integrada para operar, abastecer, reparar, conectar y formar — sobre el Lago de Maracaibo.</p>
+        <div class="stats-row">
+          <div class="stat"><strong>5</strong><span>Módulos</span></div>
+          <div class="stat"><strong>100 m</strong><span>Muelle</span></div>
+          <div class="stat"><strong>24/7</strong><span>Marine</span></div>
+          <div class="stat"><strong>13.5–20.5 ha</strong><span>Terreno</span></div>
+        </div>
+        <p class="tagline">Lake Maracaibo · Industrial Waterfront</p>
+        <p class="photo-credit">Foto: ESA Copernicus Sentinel-2 · Lago de Maracaibo (Cabimas visible al sur del puente)</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: LA OPORTUNIDAD -->
+    <section class="slide" data-slide="2">
+      <div class="slide-bg split-left" style="background-image: url('assets/pozos-petroleros-1929.jpg')"></div>
+      <div class="slide-overlay gradient-right"></div>
+      <div class="slide-content split">
+        <div class="text-block">
+          <p class="eyebrow">La Oportunidad</p>
+          <h2>De infraestructura dispersa a plataforma compartida</h2>
+          <p>El programa consolida en un solo predio lo que hoy cada empresa resuelve de forma individual.</p>
+          <ul class="module-list">
+            <li><span class="num">01</span><div><strong>Operar</strong> — Módulo propio: galpón + oficinas + patio</div></li>
+            <li><span class="num">02</span><div><strong>Mover</strong> — Muelles: carga + pasajeros + sanitario</div></li>
+            <li><span class="num">03</span><div><strong>Servir</strong> — Abastecimiento 24/7: fuel + agua + provisiones</div></li>
+            <li><span class="num">04</span><div><strong>Proteger</strong> — Astillero + residuos + emergencia + regulación</div></li>
+            <li><span class="num">05</span><div><strong>Crecer</strong> — Formación técnica, comunidad + expansión</div></li>
+          </ul>
+          <p class="callout">Una sola base. Múltiples operadores. Servicios compartidos con control.</p>
+        </div>
+        <div class="photo-block">
+          <img src="assets/contaminacion-lago.jpg" alt="Costa del Lago de Maracaibo — contexto operativo actual">
+          <p class="photo-caption">Costa Oriental del Lago · Cabimas y COL · Wikimedia Commons</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: MASTER PLAN -->
+    <section class="slide" data-slide="3">
+      <div class="slide-bg" style="background-image: url('assets/puente-cabimas.jpg')"></div>
+      <div class="slide-overlay gradient-bottom"></div>
+      <div class="slide-content">
+        <p class="eyebrow">Master Plan Conceptual</p>
+        <h2>Dos parcelas, un ecosistema operativo</h2>
+        <p class="subtitle">Ribera para operación pesada; interior para formación, bienestar y vinculación.</p>
+        <div class="parcel-grid">
+          <article class="parcel parcel-a">
+            <h3>Parcela A · Ribera</h3>
+            <span class="area">8–11 ha</span>
+            <ul>
+              <li>5 módulos · astillero · residuos · servicios</li>
+              <li>Vialidad pesada · emergencia + helipuerto</li>
+              <li>Lago · muelle operativo 100 m · 5 puestos × 20 m</li>
+            </ul>
+          </article>
+          <article class="parcel parcel-b">
+            <h3>Parcela B · Interior</h3>
+            <span class="area">2.5–4.5 ha</span>
+            <ul>
+              <li>Campus técnico · bienestar</li>
+              <li>Apoyo comunitario</li>
+              <li>1–2 km propuestos desde ribera</li>
+            </ul>
+          </article>
+          <article class="parcel parcel-reserva">
+            <h3>Reserva</h3>
+            <span class="area">3–5 ha</span>
+            <p>Expansión futura del complejo</p>
+          </article>
+        </div>
+        <img class="map-inset" src="assets/maracaibo-basin.png" alt="Cuenca de Maracaibo">
+        <p class="photo-credit">Fondo: Puente General Rafael Urdaneta visto desde Cabimas · Wilfredor / Wikimedia</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: CORE INDUSTRIAL -->
+    <section class="slide" data-slide="4">
+      <div class="slide-bg" style="background-image: url('assets/sunrise-on-vereda-del-lago-and-eagle-austin-ship-in-maracaibo-lake.jpg')"></div>
+      <div class="slide-overlay gradient-dark"></div>
+      <div class="slide-content">
+        <p class="eyebrow">Core Industrial</p>
+        <h2>La ribera diseñada para producir disponibilidad</h2>
+        <p class="flow">Flujo operativo: empresa → logística → muelle → embarcación, sin mezclar pasajeros, emergencia o residuos.</p>
+        <div class="grid-3x2">
+          <div class="card"><span>01</span><h4>Módulos empresariales</h4><p>5 módulos · 1.200 m² galpón c/u · oficinas, patio y estacionamiento dedicado.</p></div>
+          <div class="card"><span>02</span><h4>Muelles + acceso</h4><p>100 m preliminares · 5 puestos · calado 5,0 m · carga y pasajeros segregados.</p></div>
+          <div class="card"><span>03</span><h4>Astillero</h4><p>Varada / travelift o dique flotante 3.500 t · grúa 300 t · talleres especializados.</p></div>
+          <div class="card"><span>04</span><h4>Residuos</h4><p>Recepción, clasificación, segregación, tratamiento y despacho bajo control.</p></div>
+          <div class="card"><span>05</span><h4>Vialidad pesada</h4><p>Gandolas, cisternas, pesaje, radios de giro y patios sin bloquear rutas críticas.</p></div>
+          <div class="card"><span>06</span><h4>Utilities resilientes</h4><p>Subestación + respaldo 2,5 MVA · agua · saneamiento · telecom.</p></div>
+        </div>
+        <p class="footer-note">07 Control en sitio: INEA · Capitanía de Puertos · Guardacostas · seguridad operativa</p>
+        <p class="photo-credit">Foto: Tanquero Eagle Austin en el Lago de Maracaibo · Vereda del Lago · Wikimedia</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: MARINE SERVICE -->
+    <section class="slide" data-slide="5">
+      <div class="slide-bg" style="background-image: url('assets/tanquero-puente.jpg')"></div>
+      <div class="slide-overlay gradient-dark"></div>
+      <div class="slide-content">
+        <p class="eyebrow">Marine Service</p>
+        <h2>Un "pit stop" 24/7 para la flota</h2>
+        <p class="subtitle">La propuesta convierte el muelle en un nodo continuo de abastecimiento y despacho.</p>
+        <div class="service-grid">
+          <div class="service"><abbr>CO</abbr><h4>Combustible</h4><p>Recepción · almacenamiento · bombeo · medición</p></div>
+          <div class="service"><abbr>AG</abbr><h4>Agua + Hielo</h4><p>Potable a bordo · cámaras frías · despacho</p></div>
+          <div class="service"><abbr>PR</abbr><h4>Provisiones</h4><p>Alimentos secos · refrigerados · comidas preparadas</p></div>
+          <div class="service"><abbr>LU</abbr><h4>Lubricantes</h4><p>Aceites · grasas · filtros · consumibles técnicos</p></div>
+          <div class="service"><abbr>RE</abbr><h4>Repuestos</h4><p>Alta rotación · herramientas · mangueras · EPP</p></div>
+          <div class="service"><abbr>PE</abbr><h4>Pedidos</h4><p>Central de atención · consolidación · distribución interna</p></div>
+        </div>
+        <p class="callout">Continuidad operativa = turnos + respaldo eléctrico + rutas segregadas + control</p>
+        <p class="photo-credit">Foto: Tanquero cruzando el puente sobre el Lago de Maracaibo · Wilfredor / Wikimedia</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: SAFETY + CONTINUITY -->
+    <section class="slide" data-slide="6">
+      <div class="slide-bg split-right" style="background-image: url('assets/oil-tanker-crossing-the-bridge-over-lake-maracaibo-4.jpg')"></div>
+      <div class="slide-overlay gradient-left"></div>
+      <div class="slide-content split reverse">
+        <div class="text-block">
+          <p class="eyebrow">Safety + Continuity</p>
+          <h2>La operación crítica no puede detenerse</h2>
+          <p>Emergencia médica, respuesta industrial y redundancia se diseñan como parte del negocio.</p>
+          <div class="safety-items">
+            <div class="safety-item"><span>A</span><div><strong>Centro de atención primaria</strong><p>400 m² preliminares. Atención básica, salud ocupacional, estabilización y transferencia — sin hospitalización.</p></div></div>
+            <div class="safety-item"><span>B</span><div><strong>Helipuerto compartido</strong><p>AW139 / Bell 412 / S-76 como referencias. Evacuación médica con prioridad operacional.</p></div></div>
+            <div class="safety-item"><span>C</span><div><strong>Respuesta industrial</strong><p>Brigada, rescate, incendios, control de derrames y rutas despejadas hacia áreas críticas.</p></div></div>
+          </div>
+          <p class="callout">Diseño por sectores → mantenimiento sin interrumpir toda la operación</p>
+        </div>
+        <div class="photo-stack">
+          <img src="assets/contaminacion-del-lago-de-maracaibo-2.jpg" alt="Lago de Maracaibo — respuesta ambiental crítica">
+          <p class="photo-caption">Contexto operativo y ambiental del Lago · Costa Oriental · Wikimedia</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: PEOPLE + COMMUNITY -->
+    <section class="slide" data-slide="7">
+      <div class="slide-bg" style="background-image: url('assets/mene-grande-cabimas.jpg')"></div>
+      <div class="slide-overlay gradient-dark"></div>
+      <div class="slide-content">
+        <p class="eyebrow">People + Community</p>
+        <h2>Un hub que también construye capacidad local</h2>
+        <p class="subtitle">Formación técnica, bienestar del personal y vinculación comunitaria comparten infraestructura sin duplicarla.</p>
+        <div class="community-grid">
+          <article>
+            <h3>Campus Técnico</h3>
+            <ul>
+              <li>6 aulas preliminares · 2 niveles</li>
+              <li>Talleres de oficios · laboratorios y simuladores</li>
+              <li>Supervivencia, rescate e incendios</li>
+              <li>Biblioteca y salas de estudio</li>
+            </ul>
+            <p class="highlight-num">180 comensales / turno (preliminar)</p>
+          </article>
+          <article>
+            <h3>Vinculación</h3>
+            <ul>
+              <li>Industria + Cabimas</li>
+              <li>Atención vecinal · capacitación laboral</li>
+              <li>Emprendimiento local</li>
+              <li>Plaza sombreada + transporte</li>
+              <li>Jornadas sociales coordinadas</li>
+            </ul>
+          </article>
+        </div>
+        <p class="callout">Licencia social para operar · Talento para crecer</p>
+        <p class="photo-credit">Foto: Antigua sede Mene Grande Oil Company, Cabimas (1951) · Wilfredor / Wikimedia</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: SCALE SNAPSHOT -->
+    <section class="slide" data-slide="8">
+      <div class="slide-bg dim" style="background-image: url('assets/lago-maracaibo-satelite.jpg')"></div>
+      <div class="slide-overlay solid"></div>
+      <div class="slide-content center">
+        <p class="eyebrow">Scale Snapshot</p>
+        <h2>El programa, en números</h2>
+        <p class="subtitle">Magnitudes de referencia para dimensionar arquitectura e ingeniería — sujetas a validación especializada.</p>
+        <div class="numbers-grid">
+          <div class="number-card"><strong>5</strong><span>módulos empresariales</span></div>
+          <div class="number-card"><strong>6.000 m²</strong><span>galpones totales</span></div>
+          <div class="number-card"><strong>100 m</strong><span>frente de muelle</span></div>
+          <div class="number-card"><strong>5 × 20 m</strong><span>puestos de atraque</span></div>
+          <div class="number-card"><strong>5,0 m</strong><span>calado propuesto</span></div>
+          <div class="number-card"><strong>3.500 t</strong><span>dique preliminar</span></div>
+          <div class="number-card"><strong>300 t</strong><span>grúa preliminar</span></div>
+          <div class="number-card"><strong>2,5 MVA</strong><span>respaldo eléctrico</span></div>
+          <div class="number-card wide"><strong>13,5–20,5 ha</strong><span>terreno total preliminar</span></div>
+        </div>
+        <div class="legend">
+          <span class="pill ok">Por validar</span>
+          <span class="pill warn">Por definir desde cero</span>
+        </div>
+        <p class="note">El programa ya fija relaciones funcionales; la siguiente fase valida capacidad, superficie, tecnología, riesgos y compatibilidad de flota.</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: DESIGN GATES -->
+    <section class="slide" data-slide="9">
+      <div class="slide-bg split-left" style="background-image: url('assets/orinoco-faja-usgs.jpg')"></div>
+      <div class="slide-overlay gradient-right"></div>
+      <div class="slide-content split">
+        <div class="text-block">
+          <p class="eyebrow">Design Gates</p>
+          <h2>Las decisiones que desbloquean el masterplan</h2>
+          <p>Antes de congelar layout y CAPEX, el diseño especializado debe cerrar estas variables.</p>
+          <div class="gates-grid">
+            <div><span>01</span> Demanda — empresas · flota · turnos · crecimiento</div>
+            <div><span>02</span> Agua — batimetría · niveles · dragado · maniobra</div>
+            <div><span>03</span> Astillero — travelift vs. dique · capacidades · expansión</div>
+            <div><span>04</span> Utilities — cargas · autonomía · redes separadas</div>
+            <div><span>05</span> Risk — combustible · residuos · incendios · HSE</div>
+            <div><span>06</span> Mobility — tránsito pesado · pasajeros · emergencia</div>
+            <div><span>07</span> Aviation — aeronave de diseño · ubicación · trayectorias</div>
+            <div><span>08</span> Land — balance de áreas · parcelas · reserva</div>
+          </div>
+          <p class="callout">Objetivo: Programa de necesidades → Masterplan validado → Ingeniería + modelo de negocio</p>
+        </div>
+        <div class="photo-block vertical">
+          <img src="assets/pozos-petroleros-1929.jpg" alt="Pozos petroleros históricos en el Lago de Maracaibo, 1929">
+          <img src="assets/mene-grande-cabimas.jpg" alt="Herencia petrolera de Cabimas">
+          <p class="photo-caption">Herencia petrolera: Lago de Maracaibo (1929) y Cabimas · Wikimedia Commons</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: THE NORTH STAR -->
+    <section class="slide" data-slide="10">
+      <div class="slide-bg" style="background-image: url('assets/sunrise-on-vereda-del-lago-and-eagle-austin-ship-in-maracaibo-lake.jpg')"></div>
+      <div class="slide-overlay gradient-hero"></div>
+      <div class="slide-content finale">
+        <p class="eyebrow">The North Star</p>
+        <h2>Hacer de Cabimas el punto donde la industria del Lago viene a operar.</h2>
+        <p class="lead">Más que un parque industrial: una infraestructura compartida que reduce fricción, aumenta disponibilidad y conecta operación, talento y comunidad.</p>
+        <div class="logo-lockup">
+          <span>CABIMAS</span>
+          <span class="plus">ENERGY + MARINE HUB</span>
+        </div>
+        <div class="next-step">
+          <h3>Siguiente paso</h3>
+          <p>Validar demanda + flota + batimetría + balance de áreas para convertir la visión en masterplan.</p>
+        </div>
+        <p class="photo-credit">Amanecer en Vereda del Lago · Lago de Maracaibo · Wikimedia Commons</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="dots" id="dots"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
